@@ -2,6 +2,24 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.1.43 · 2027-01-01
+
+**EN**
+- Draft and Grand Arena: opening Lytra after a match no longer lists the deck you played with
+  among your created cards.
+- Conquest: cards created in the previous round are no longer added to the ones created in the
+  new round, on either side.
+- Draft: after you pick a new run, your panel no longer shows the last run's trinket over its
+  cards.
+
+**ES**
+- Draft y Grand Arena: abrir Lytra después de una partida ya no pone el mazo que jugaste entre
+  tus cartas creadas.
+- Conquista: las cartas creadas en la ronda anterior ya no se suman a las de la ronda nueva, en
+  ninguno de los dos lados.
+- Draft: al elegir un run nuevo, tu panel ya no muestra el trinket del run anterior sobre sus
+  cartas.
+
 ## 0.1.42 · 2027-01-01
 
 **EN**
