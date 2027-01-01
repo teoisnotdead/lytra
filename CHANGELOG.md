@@ -2,6 +2,24 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.1.44 · 2027-01-01
+
+**EN**
+- Conquest: a new round no longer opens with cards created in the previous one, and the
+  opponent's cards from that round no longer take the place of the new ones.
+- Draft: your trinket shows on your panel as soon as you pick it, without waiting for the match.
+- Two skins that were drawn without their finished picture, Dormammu's and Fallen One's third,
+  now show it.
+- If a bug report can't be sent, Lytra now keeps the reason in its own log.
+
+**ES**
+- Conquista: una ronda nueva ya no empieza con cartas creadas en la anterior, y las cartas del
+  rival de esa ronda ya no ocupan el lugar de las nuevas.
+- Draft: tu trinket aparece en tu panel apenas lo eliges, sin esperar a la partida.
+- Dos variantes que se dibujaban sin su imagen final, la tercera de Dormammu y la tercera de
+  Fallen One, ahora la muestran.
+- Si un reporte de error no se puede enviar, Lytra ahora guarda el motivo en su propio registro.
+
 ## 0.1.43 · 2027-01-01
 
 **EN**
