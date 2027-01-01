@@ -2,6 +2,28 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.1.42 · 2027-01-01
+
+**EN**
+- Draft: each player's trinket now has a line over their cards, on both panels, with its icon
+  and name. Hover it to read what it does. On your panel it takes the place of the draw odds.
+- Draft: a trinket that makes cards, like Pym Particles, no longer sits on the opponent's grid
+  as if it were a card of their deck.
+- Created cards: every copy of a card that is gone once used, like Pizza Slice, now counts.
+  Yours were one short while you held the next one, and the opponent's stayed at one.
+- Draft: picking a new run no longer lists the last match's deck among your created cards.
+
+**ES**
+- Draft: el trinket de cada jugador ahora tiene una línea sobre sus cartas, en los dos paneles,
+  con su ícono y su nombre. Pasa el mouse por encima para leer qué hace. En tu panel ocupa el
+  lugar de las probabilidades de robo.
+- Draft: un trinket que crea cartas, como Pym Particles, ya no aparece en la grilla del rival
+  como si fuera una carta de su mazo.
+- Cartas creadas: ahora se cuenta cada copia de una carta que desaparece al usarse, como Pizza
+  Slice. Las tuyas marcaban una de menos mientras tenías la siguiente en la mano, y las del
+  rival se quedaban en una.
+- Draft: elegir un run nuevo ya no pone el mazo de la partida anterior entre tus cartas creadas.
+
 ## 0.1.41 · 2026-11-23
 
 **EN**
