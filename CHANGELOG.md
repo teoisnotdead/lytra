@@ -2,6 +2,26 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.1.45 · 2027-01-01
+
+**EN**
+- Opponent's panel: a card created by their effects now shows in their created cards when it
+  was destroyed, discarded or banished, as yours do. It used to stay marked as played.
+- The Ten Rings and its upgraded version now show their picture instead of only their name.
+- Draft: the seven evolved cards (Abomination, Cyclops, Hulk, Misty Knight, Shocker, The Thing
+  and Wasp) now show their picture and name.
+- The first time it opens, this version prepares all the card pictures again. It happens once
+  and can take a couple of minutes.
+
+**ES**
+- Panel del rival: una carta creada por sus efectos ahora muestra en sus cartas creadas si fue
+  destruida, descartada o desterrada, igual que las tuyas. Antes seguía marcada como jugada.
+- Diez anillos y su versión mejorada ahora muestran su imagen, y no solo su nombre.
+- Draft: las siete cartas evolucionadas (Abomination, Cyclops, Hulk, Misty Knight, Shocker, The
+  Thing y Wasp) ahora muestran su imagen y su nombre.
+- La primera vez que se abre, esta versión vuelve a preparar las imágenes de todas las cartas.
+  Pasa una sola vez y puede tardar un par de minutos.
+
 ## 0.1.44 · 2027-01-01
 
 **EN**
