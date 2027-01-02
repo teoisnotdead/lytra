@@ -2,6 +2,38 @@
 
 Each version in English, then in Spanish. *Cada versión en inglés y luego en español.*
 
+## 0.1.46 · 2027-01-02
+
+**EN**
+- Conquest and friendly series: a new round no longer starts with the last round's turn, hand
+  and piles, nor stays on them for the whole round.
+- A card of yours that goes back to your hand leaves the board on your panel, and what it did
+  before still counts as yours, like the Shots Thanos had fired.
+- Draw odds: a created copy no longer hides the card of your deck with the same name, and a
+  card you have just played no longer counts twice.
+- Created cards: one that is transformed counts once, and no longer shows up on the opponent's
+  grid as a card of their deck. Theirs are still counted if Lytra restarts mid-match.
+- Deck counter: right again after a second Thor or Daredevil, and after you retreat with cards
+  still to be revealed.
+- Energy: an Arishem created for you raises your energy, and not the opponent's.
+- Match history: a match that ends before turn 1 keeps the opponent's name, and one that ended
+  before you opened Lytra no longer counts in today's session.
+
+**ES**
+- Conquista y series amistosas: una ronda nueva ya no empieza con el turno, la mano y las pilas
+  de la anterior, ni se queda así toda la ronda.
+- Una carta tuya que vuelve a tu mano sale del tablero en tu panel, y lo que hizo antes sigue
+  contando como tuyo, como los Disparos que Thanos ya había lanzado.
+- Probabilidades de robo: una copia creada ya no oculta la carta de tu mazo con el mismo nombre,
+  y una carta que acabas de jugar ya no cuenta dos veces.
+- Cartas creadas: una que se transforma cuenta una sola vez, y ya no aparece en la grilla del
+  rival como carta de su mazo. Las suyas se siguen contando si Lytra se reinicia en la partida.
+- Contador del mazo: vuelve a ser correcto tras un segundo Thor o Daredevil, y al retirarte con
+  cartas sin revelar.
+- Energía: un Arishem creado para ti sube tu energía, y no la del rival.
+- Historial: una partida que termina antes del turno 1 conserva el nombre del rival, y una que
+  terminó antes de abrir Lytra ya no cuenta en la sesión de hoy.
+
 ## 0.1.45 · 2027-01-01
 
 **EN**
